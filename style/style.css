@@ -110,6 +110,25 @@ section {  display: flex; flex-direction: column; justify-content: center; paddi
     color: var(--text-main);
 }
 
+.key-skills {
+    list-style: none;
+    margin-top: 10px;
+    display: grid;
+    gap: 10px;
+}
+
+.key-skills li {
+    position: relative;
+    padding-left: 22px;
+}
+
+.key-skills li::before {
+    content: "→";
+    position: absolute;
+    left: 0;
+    color: var(--accent);
+}
+
 /* Les compétences prennent le reste de la place */
 .skills-wrapper {
     flex: 1 1 400px;
